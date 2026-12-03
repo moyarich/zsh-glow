@@ -35,7 +35,7 @@ on:
         default: all
         options:
           - all
-          - packages/example
+          - packages/zsh-glow
       version-mode:
         description: Version mode
         required: true
